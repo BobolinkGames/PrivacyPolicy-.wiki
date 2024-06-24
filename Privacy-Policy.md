@@ -1,4 +1,4 @@
-Welcome to the PrivacyPolicy- wiki!
+Welcome to the Sowing PrivacyPolicy wiki!
 **Privacy Policy**
 
 This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
@@ -72,7 +72,7 @@ These Services do not address anyone under the age of 13. [I/We] do not knowingl
 
 We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2022-07-05
+This policy is effective as of 2024-06-05
 
 **Contact Us**
 
