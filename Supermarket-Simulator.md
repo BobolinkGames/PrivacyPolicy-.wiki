@@ -17,14 +17,23 @@ We will stop collecting and storing your data if you opt out. This can be done o
 Link to privacy policy of third party service providers used by the app
 
 [Google Play Services](https://www.google.com/policies/privacy/)
+
 [AdMob](https://support.google.com/admob/answer/6128543?hl=en)
+
 [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
+
 [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+
 [Appodeal](https://www.appodeal.com/home/privacy-policy/)
+
 [Unity](https://unity3d.com/legal/privacy-policy)
+
 [Applovin](https://www.applovin.com/privacy/)
+
 [Adcolony](https://www.adcolony.com/privacy-policy/)
+
 [cleveradssolutions](https://cleveradssolutions.com/privacy-policy)
+
 Log Data
 
 We want to inform you that whenever you use our Service, in a case of an error in the app We collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
